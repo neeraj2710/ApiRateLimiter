@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: #e2e8f0;
+}
+
+/* Container */
+.container {
+    max-width: 750px;
+    margin: auto;
+    padding: 25px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Button */
+button {
+    display: block;
+    margin: auto;
+    padding: 12px 30px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    background: #22c55e;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 15px #22c55e;
+    transform: scale(1.05);
+}
+
+/* Status */
+.status {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* Cards */
+.card {
+    position: relative;
+    padding: 20px;
+    border-radius: 10px;
+    background: #0f172a;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    text-align: left;
+}
+
+/* Glow border line */
+.card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 5px;
+    border-radius: 10px 0 0 10px;
+}
+
+/* Colors */
+.green::before { background: #22c55e; }
+.red::before { background: #ef4444; }
+.blue::before { background: #3b82f6; }
+
+/* Text */
+.card h3 {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Chart */
+.chart-card {
+    margin-top: 30px;
+    padding: 20px;
+    background: #0f172a;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}

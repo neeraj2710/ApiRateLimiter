@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rate Limiter Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⚡ API Rate Limiter Dashboard</h1>
+
+    <!-- Button -->
+    <button onclick="callAPI()">Send Request</button>
+    <p id="status" class="status"></p>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+
+        <div class="card">
+            <h3>Total Requests</h3>
+            <p id="total">0</p>
+        </div>
+
+        <div class="card green">
+            <h3>Allowed</h3>
+            <p id="allowed">0</p>
+        </div>
+
+        <div class="card red">
+            <h3>Blocked</h3>
+            <p id="blocked">0</p>
+        </div>
+
+        <div class="card blue">
+            <h3>Tokens Left</h3>
+            <p id="tokens">0</p>
+        </div>
+
+    </div>
+
+    <!-- Graph -->
+    <div class="chart-card">
+        <h3 style="margin-bottom:10px;">Live Requests</h3>
+        <canvas id="chart"></canvas>
+    </div>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
